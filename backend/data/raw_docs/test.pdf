@@ -1,0 +1,71 @@
+%PDF-1.4
+1 0 obj
+<<
+/Length 44
+>>
+stream
+BT
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+>>
+endobj
+2 0 obj
+<<
+/Length 100
+>>
+stream
+Contract Agreement
+
+This is a test contract document.
+
+Article 1: Terms
+The parties agree to the following terms and conditions.
+
+1.1 Payment Terms
+Payment shall be made within 30 days of invoice.
+
+1.2 Termination
+Either party may terminate with 30 days notice.
+
+Article 2: Liability
+Liability is limited to the contract value.
+
+endstream
+endobj
+3 0 obj
+<<
+/Type /Page
+/Parent 4 0 R
+/Resources 1 0 R
+/Contents 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Pages
+/Kids [3 0 R]
+/Count 1
+>>
+endobj
+5 0 obj
+<<
+/Type /Catalog
+/Pages 4 0 R
+>>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000010 00000 n 
+0000000059 00000 n 
+0000000115 00000 n 
+0000000174 00000 n 
+0000000198 00000 n 
+trailer
+<<
+/Size 6
+/Root 5 0 R
+>>
+startxref
+%%EOF
